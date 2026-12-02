@@ -12,7 +12,7 @@ import sys
 RECIPE = """ONE-POUND BANANA CAKE (roasted banana + brown butter)
 454 g each: plain flour, unsalted butter, caster sugar, very ripe bananas (4), eggs (9).
 1 Heat oven 170C/325F; butter and line a 23 cm loaf tin.
-2 Roast bananas, skins on, 15 min till black and syrupy; mash - double sweetness.
+2 Roast bananas, skins on, 15 min till black and syrupy; mash - this doubles sweetness.
 3 Melt 150 g butter till nutty amber; cool 10 min. Beat with sugar 3 min till pale.
 4 Whisk in the 9 eggs one by one; stir in the banana and 5 g vanilla.
 5 Fold in flour, 8 g bicarb, 5 g salt; twelve strokes only, stop when no streaks show.
